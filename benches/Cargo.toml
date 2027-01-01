@@ -1,0 +1,33 @@
+[package]
+name = "pq-bench"
+description = "Times how long signatures take to check and to reject"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+pq-schemes = { path = "../schemes" }
+
+[lib]
+name = "pq_bench"
+path = "clock.rs"
+
+[[bin]]
+name = "measure"
+path = "measure.rs"
+
+[[bin]]
+name = "sizes"
+path = "sizes.rs"
+
+[[bin]]
+name = "tamper_scan"
+path = "tamper_scan.rs"
+
+# `clock.rs` needs one assembly loop, so unlike `schemes` this crate cannot forbid it.
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }

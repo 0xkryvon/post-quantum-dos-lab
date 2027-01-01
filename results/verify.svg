@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 300" role="img" aria-label="Time to reject junk, and bytes per transaction, for each signature scheme">
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13px;fill:#191919}.head{font-size:16px;font-weight:600}.title{fill:#666666}.value{font-variant-numeric:tabular-nums}</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16" y="30" class="head">What one bad signature costs a node</text>
+<text x="178" y="97" text-anchor="end">ECDSA secp256k1</text>
+<text x="178" y="131" text-anchor="end">leanSPHINCS (portable)</text>
+<text x="178" y="165" text-anchor="end">leanSPHINCS (Reth&#x27;s)</text>
+<text x="178" y="199" text-anchor="end">ML-DSA-44</text>
+<text x="178" y="233" text-anchor="end">Falcon-512 (FN-DSA)</text>
+<text x="178" y="267" text-anchor="end">SLH-DSA-SHA2-128s</text>
+<text x="190" y="66" class="title">Time to reject the worst junk (µs at 3 GHz)</text>
+<path fill="#9a9a9a" d="M190 84h33.0q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0H190z"/><text x="233.0" y="97" class="value">50</text>
+<path fill="#257de0" d="M190 118h237.5q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0H190z"/><text x="437.5" y="131" class="value">327</text>
+<path fill="#257de0" d="M190 152h246.0q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0H190z"/><text x="446.0" y="165" class="value">338</text>
+<path fill="#257de0" d="M190 186h17.3q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0H190z"/><text x="217.3" y="199" class="value">28.8</text>
+<path fill="#257de0" d="M190 220h10.6q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0H190z"/><text x="210.6" y="233" class="value">19.8</text>
+<path fill="#257de0" d="M190 254h147.4q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0H190z"/><text x="347.4" y="267" class="value">205</text>
+<path stroke="#d9d9d9" d="M189.5 78V278"/>
+<text x="520" y="66" class="title">Bytes sent per transaction</text>
+<path fill="#9a9a9a" d="M520 84h1.0q1.0 0 1.0 1.0v15.9q0 1.0 -1.0 1.0H520z"/><text x="528.1" y="97" class="value">65</text>
+<path fill="#257de0" d="M520 118h211.9q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0H520z"/><text x="741.9" y="131" class="value">6,812</text>
+<path fill="#257de0" d="M520 152h211.9q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0H520z"/><text x="741.9" y="165" class="value">6,812</text>
+<path fill="#257de0" d="M520 186h114.3q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0H520z"/><text x="644.3" y="199" class="value">3,732</text>
+<path fill="#257de0" d="M520 220h45.5q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0H520z"/><text x="575.5" y="233" class="value">1,563</text>
+<path fill="#257de0" d="M520 254h246.0q4.0 0 4.0 4.0v10.0q0 4.0 -4.0 4.0H520z"/><text x="776.0" y="267" class="value">7,888</text>
+<path stroke="#d9d9d9" d="M519.5 78V278"/>
+</svg>

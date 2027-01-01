@@ -1,0 +1,7 @@
+/target
+/reth-fork/target
+/reth-fork/vendor
+__pycache__/
+.venv/
+
+todo.md

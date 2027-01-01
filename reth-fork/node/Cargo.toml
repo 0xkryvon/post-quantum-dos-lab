@@ -1,0 +1,22 @@
+[package]
+name = "pq-node"
+description = "Patched Reth on a private chain, to test and measure signature checks"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+alloy-consensus.workspace = true
+alloy-eips.workspace = true
+alloy-primitives.workspace = true
+eyre = "0.6"
+futures-util = "0.3"
+pq-schemes.workspace = true
+pq-txs.workspace = true
+reth-concurrency = { path = "../vendor/reth/crates/concurrency", features = ["async"] }
+# None of Reth's optional extras: no JIT (LLVM), no JavaScript tracer, no telemetry.
+reth-ethereum = { path = "../vendor/reth/crates/ethereum/reth", features = ["node", "test-utils", "asm-keccak"] }
+
+[lints]
+workspace = true

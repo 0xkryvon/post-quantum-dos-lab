@@ -1,0 +1,7 @@
+id,name,library,public_key_bytes,signature_bytes,auth_bytes
+ecdsa,ECDSA secp256k1,"secp256k1 0.29.100",20,65,65
+leansphincs,leanSPHINCS (portable),"leansphincs 0.2.0",40,6772,6812
+leansphincs-reth,leanSPHINCS (Reth's),"lean_sphincs, leanVM 9e2be15",40,6772,6812
+mldsa44,ML-DSA-44,"aws-lc-rs 1.20.0",1312,2420,3732
+fndsa512,Falcon-512 (FN-DSA),"fn-dsa 0.4.0",897,666,1563
+slhdsa128s,SLH-DSA-SHA2-128s,"slh-dsa 0.2.0",32,7856,7888
